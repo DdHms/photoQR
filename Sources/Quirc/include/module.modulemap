@@ -1,0 +1,5 @@
+module Quirc {
+    header "quirc.h"
+    header "PhotoQRQuirc.h"
+    export *
+}
